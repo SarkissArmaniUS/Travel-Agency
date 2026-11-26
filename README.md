@@ -47,8 +47,8 @@ The layout comes from a public Next.js tutorial design (Hilink). My work is ever
 Requires **Node.js 20+** (LTS recommended).
 
 ```bash
-git clone https://github.com/SarkissArmaniUS/YOUR-REPO-NAME.git
-cd YOUR-REPO-NAME
+git clone https://github.com/SarkissArmaniUS/Travel-Agency.git
+cd Travel-Agency
 npm install
 cp .env.local.example .env.local   # fill in the values below
 npm run dev
